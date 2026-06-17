@@ -1,0 +1,26 @@
+{
+  "source": "archivo cesar.pdf",
+  "note": "TZALOA — Revista de la Olimpiada Mexicana de Matemáticas, Año 2009 No.1. Ecuaciones transcritas a mano desde la geometría cruda de glifos (independiente de los algoritmos). 'accept' lista formas LaTeX equivalentes; una coincidencia (substring tras canonicalizar) cuenta como acierto.",
+  "math": [
+    { "id": "p25-sqrt", "page": 25, "desc": "Raíz cuadrada con exponentes y radicando compuesto", "accept": ["DC = \\sqrt{60^2 - 48^2} = \\sqrt{1296} = 36"] },
+    { "id": "p27-pm-squares", "page": 27, "desc": "Suma alterna de cuadrados con elipsis", "accept": ["n = \\pm 1^2 \\pm 2^2 \\pm \\cdots \\pm n^2"] },
+    { "id": "p27-example", "page": 27, "desc": "Ejemplo numérico con cuadrados", "accept": ["4 = 1^2 - 2^2 - 3^2 + 4^2"] },
+    { "id": "p27-zt1", "page": 27, "desc": "Sistema z+t=xy", "accept": ["z + t = xy"] },
+    { "id": "p27-zt2", "page": 27, "desc": "Sistema zt=x+y", "accept": ["zt = x + y"] },
+    { "id": "p26-angle", "page": 26, "desc": "Ángulos en grados (superíndice ◦)", "accept": ["\\angle ABC = \\angle BCA = 40^{\\circ}", "\\angle ABC = \\angle BCA = 40^\\circ"] },
+    { "id": "p30-divisors-sub", "page": 30, "desc": "Cadena de divisores con subíndices", "accept": ["1 = d_1 < d_2 < d_3 < \\cdots < d_k = n"] },
+    { "id": "p30-d2sq", "page": 30, "desc": "Subíndice y superíndice simultáneos", "accept": ["n = d_2^2 + d_3^3", "n = d^2_2 + d^3_3"] },
+    { "id": "p40-f0", "page": 40, "desc": "Valor de función", "accept": ["f(0) = 0"] },
+    { "id": "p40-f2n", "page": 40, "desc": "Ecuación funcional par", "accept": ["f(2n) = 2f(n)"] },
+    { "id": "p40-f2n1", "page": 40, "desc": "Ecuación funcional impar", "accept": ["f(2n + 1) = n + 2f(n)"] },
+    { "id": "p40-blackboard", "page": 40, "desc": "Conjunto blackboard ℕ con subíndice", "accept": ["\\mathbb{N}_0 \\to \\mathbb{N}_0", "\\mathbb{N} \\to \\mathbb{N}"] },
+    { "id": "p40-setbuilder", "page": 40, "desc": "Conjunto por comprensión", "accept": ["L = \\{n \\mid f(n) < f(n + 1)\\}", "L = \\{n | f(n) < f(n + 1)\\}"] },
+    { "id": "p40-geq", "page": 40, "desc": "Desigualdad", "accept": ["n \\geq 0"] },
+    { "id": "p35-product", "page": 35, "desc": "Producto y resultado", "accept": ["16 \\cdot 65 = 1040"] }
+  ],
+  "prose": [
+    { "id": "title", "page": 25, "accept": ["problemas de práctica"] },
+    { "id": "divisors-text", "page": 30, "accept": ["divisores del entero positivo"] },
+    { "id": "olimpiada", "page": 30, "accept": ["Olimpiada"] }
+  ]
+}

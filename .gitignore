@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.vite/
+
+# Duplicate of the benchmark fixture (cesar.pdf is the tracked one)
+archivo cesar.pdf

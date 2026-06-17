@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-06-17T23:22:41.322Z",
+  "source": "cesar.pdf",
+  "mathTotal": 15,
+  "winner": "structural",
+  "algorithms": [
+    {
+      "id": "structural",
+      "name": "Structural (font-aware)",
+      "mathPassed": 15,
+      "mathTotal": 15,
+      "mathRate": 100
+    },
+    {
+      "id": "geometric",
+      "name": "Geometric (layout-aware)",
+      "mathPassed": 14,
+      "mathTotal": 15,
+      "mathRate": 93.3
+    },
+    {
+      "id": "linear",
+      "name": "Linear (baseline)",
+      "mathPassed": 7,
+      "mathTotal": 15,
+      "mathRate": 46.7
+    }
+  ]
+}

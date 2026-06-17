@@ -1,0 +1,25 @@
+{
+  "name": "pdf-math-extractor",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json && vite build",
+    "preview": "vite preview",
+    "eval": "tsx eval/run.ts"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.8",
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^25.9.3",
+    "pdfjs-dist": "4.7.76",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.16"
+  },
+  "dependencies": {
+    "katex": "^0.17.0",
+    "markdown-it": "^14.2.0"
+  }
+}
