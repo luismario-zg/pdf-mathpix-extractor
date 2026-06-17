@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PDF → MathPix Markdown · Extractor de ecuaciones</title>
+    <meta name="description" content="Extractor de texto y ecuaciones de PDF a MathPix Markdown con algoritmos seleccionables y aportables por la comunidad. 100% en el navegador." />
+    <script type="module" crossorigin src="/pdf-mathpix-extractor/assets/index-DABs_GkA.js"></script>
+    <link rel="stylesheet" crossorigin href="/pdf-mathpix-extractor/assets/index-D52eGPjU.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">∑</span>
+        <div>
+          <h1>PDF → MathPix Markdown</h1>
+          <p class="tagline">Extractor de ecuaciones por algoritmos seleccionables · open source · 100% en tu navegador</p>
+        </div>
+      </div>
+      <a class="repo-link" href="#contribuir" data-scroll>Aporta un algoritmo →</a>
+    </header>
+
+    <main>
+      <section class="panel input-panel">
+        <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Cargar PDF">
+          <input id="file" type="file" accept="application/pdf" hidden />
+          <div class="dz-inner">
+            <strong>Arrastra un PDF aquí</strong>
+            <span>o haz clic para elegir un archivo</span>
+            <small id="dz-hint">Ideal para PDFs generados con LaTeX (revistas, exámenes, papers)</small>
+          </div>
+        </div>
+
+        <div class="controls">
+          <div class="control">
+            <label for="algo">Algoritmo de extracción</label>
+            <select id="algo"></select>
+            <p id="algo-desc" class="algo-desc"></p>
+          </div>
+          <div class="control">
+            <label for="pages">Páginas <span class="muted">(opcional, ej. 1-5, 25, 30)</span></label>
+            <input id="pages" type="text" placeholder="todas" />
+          </div>
+          <button id="extract" class="primary" disabled>Extraer</button>
+        </div>
+
+        <div id="status" class="status" hidden></div>
+      </section>
+
+      <section class="panel output-panel" id="output" hidden>
+        <div class="output-head">
+          <div class="tabs">
+            <button class="tab active" data-tab="preview">Vista previa</button>
+            <button class="tab" data-tab="markdown">MathPix Markdown</button>
+          </div>
+          <div class="exports">
+            <button data-export="copy" title="Copiar Markdown al portapapeles">Copiar</button>
+            <button data-export="md">.md</button>
+            <button data-export="tex">.tex (LaTeX)</button>
+            <button data-export="gdoc">Google Docs</button>
+          </div>
+        </div>
+        <div id="tab-preview" class="tab-pane active"><div id="preview" class="preview"></div></div>
+        <div id="tab-markdown" class="tab-pane"><textarea id="markdown" spellcheck="false"></textarea></div>
+      </section>
+
+      <section class="panel info-panel" id="contribuir">
+        <h2>Cómo funciona</h2>
+        <p>
+          Cada algoritmo recibe el mismo <em>modelo normalizado</em> del PDF (glifos con posición, tamaño y fuente real:
+          <code>CMMI10</code>, <code>CMSY10</code>, <code>CMEX10</code>…) y produce
+          <a href="https://mathpix.com/docs/mathpix-markdown/overview" target="_blank" rel="noopener">MathPix Markdown</a>.
+          No se usan modelos de IA ni OCR: todo es análisis geométrico y de fuentes, ejecutado localmente.
+        </p>
+        <div id="benchmark" class="benchmark"></div>
+        <h2 id="aportar">Aportar un algoritmo</h2>
+        <p>
+          Implementa la interfaz <code>ExtractionAlgorithm</code> (una función pura sobre <code>ParsedDocument</code>) y
+          regístrala en <code>src/algorithms/registry.ts</code>. Corre <code>pnpm eval</code> para medir su tasa de
+          extracción sin fallos contra el set de referencia; el mejor se fija como predeterminado automáticamente.
+          Más detalles en <code>CONTRIBUTING.md</code>.
+        </p>
+      </section>
+    </main>
+
+    <footer><span>Sin servidores · tu PDF nunca sale de tu equipo</span></footer>
+
+  </body>
+</html>
